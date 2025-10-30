@@ -9,8 +9,11 @@
             InitializeComponent();
         }
 
-        private void OnCounterClicked(object sender, EventArgs e)
+        void healthPointsChanged(object sender, ValueChangedEventArgs args)
         {
+            double value = args.NewValue;
+            int valueInt = (int)value;
+            healthPointsLabel.Text = String.Format("\t{0}", valueInt);
         }
     }
 

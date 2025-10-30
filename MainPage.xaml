@@ -4,14 +4,25 @@
              x:Class="eztagscompanion.MainPage">
 
     <ScrollView>
-        <VerticalStackLayout
-            Padding="30,0"
-            Spacing="25">
-            <Label
-                Text="Character Name"/>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            
+            <!-- Player Character or NPC Details -->
+            <Label Text="Character Name"/>
             <Editor x:Name="name"
                 Placeholder="Enter character name..."
                 HeightRequest="50"/>
+
+            <!-- Health Bar ***REMEMBER TO ADD MAX AND MIN VALUE HEALTH OPTIONS*** -->
+            <HorizontalStackLayout>
+                <Label Text="Health:"/>
+                <Label x:Name="healthPointsLabel"
+                       Text="   0"/>
+            </HorizontalStackLayout>
+            <Slider Minimum="-10"
+                    Maximum="10"
+                    MinimumTrackColor="Red"
+                    MaximumTrackColor="Orange"
+                    ValueChanged="healthPointsChanged"/>
 
         </VerticalStackLayout>
     </ScrollView>

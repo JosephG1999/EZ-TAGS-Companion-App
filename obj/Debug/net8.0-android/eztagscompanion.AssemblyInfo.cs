@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("eztagscompanion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+7bdf8422eaa448a39f728c5eeab4b6ff2138525e")]
 [assembly: System.Reflection.AssemblyProductAttribute("eztagscompanion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("eztagscompanion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
